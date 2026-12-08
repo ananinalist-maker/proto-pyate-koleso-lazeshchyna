@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ananinalist-maker.github.io/proto-pyate-koleso-lazeshchyna/sitemap.xml
